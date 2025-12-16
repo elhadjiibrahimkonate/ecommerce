@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NomDuSite - Ordinateur Portable Gamer Ultra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>NomDuSite</h1>
+                </div>
+                <div class="support-info">
+                    <div class="support-phone">
+                        <span>+225</span>
+                        Support 24/7
+                    </div>
+                    <a href="#" class="contact-link">Contactez-nous</a>
+                    <div class="cart">
+                        <div class="cart-icon">🛒</div>
+                        <div class="cart-info">
+                            <div class="cart-count">3 article(s)</div>
+                            <div class="cart-price">2 879,97 €</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <div class="categories-nav">
+                    <div class="category-label">
+                        <strong>NOS CATÉGORIES</strong>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="catalogue.html" class="active">Ordinateurs Portables</a></li>
+                        <li><a href="#">Ordinateurs de bureau</a></li>
+                        <li><a href="#">Imprimantes & Scanners</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+        <nav class="breadcrumb">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li class="separator">›</li>
+                <li><a href="catalogue.html">Ordinateurs Portables</a></li>
+                <li class="separator">›</li>
+                <li><a href="#">Gaming</a></li>
+                <li class="separator">›</li>
+                <li class="current">Ordinateur Portable Gamer Ultra</li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Product Detail -->
+    <div class="container">
+        <div class="product-detail">
+            <div class="product-main">
+                <!-- Gallery -->
+                <div class="product-gallery">
+                    <img src="images/pc1.jpg" 
+                         alt="Ordinateur Portable Gamer Ultra" class="main-image" id="mainImage">
+                    
+                    <div class="image-thumbnails">
+                        <img src="images/pc1.jpg" 
+                             alt="Vue 1" class="thumbnail active" onclick="changeImage(this.src)">
+                        <img src="images/pc2.jpg" 
+                             alt="Vue 2" class="thumbnail" onclick="changeImage(this.src)">
+                        <img src="images/1.jpg" 
+                             alt="Vue 3" class="thumbnail" onclick="changeImage(this.src)">
+                        <img src="images/1 (1).jpg" 
+                             alt="Vue 4" class="thumbnail" onclick="changeImage(this.src)">
+                        <img src="images/imp1.jpg" 
+                             alt="Vue 360°" class="thumbnail" onclick="changeImage(this.src)">
+                    </div>
+                </div>
+
+                <!-- Details -->
+                <div class="product-details">
+                    <div class="product-header">
+                        <div class="product-brand">TECHPRO</div>
+                        <h1 class="product-name">Ordinateur Portable Gamer Ultra</h1>
+                        <div class="product-rating-large">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>4.8/5 (217 avis)</span>
+                            <span class="product-ref">Réf: LP-GAMER-ULTRA-001</span>
+                        </div>
+                    </div>
+
+                    <div class="price-section">
+                        <div class="final-price">1 899,99 €</div>
+                        <div class="original-price">2 374,99 €</div>
+                        <div class="discount">-20% Économisez 475 €</div>
+                        <div class="delivery-info">
+                            <i class="fas fa-shipping-fast"></i>
+                            En stock - Livraison offerte sous 48h
+                        </div>
+                    </div>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label class="option-label">Processeur</label>
+                            <select class="option-select">
+                                <option>Intel Core i9 12e génération</option>
+                                <option>Intel Core i7 12e génération</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label class="option-label">Mémoire RAM</label>
+                            <select class="option-select">
+                                <option>32Go DDR5</option>
+                                <option>16Go DDR5</option>
+                                <option>64Go DDR5</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label class="option-label">Stockage</label>
+                            <select class="option-select">
+                                <option>SSD 2To NVMe</option>
+                                <option>SSD 1To NVMe</option>
+                                <option>SSD 4To NVMe</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label class="option-label">Couleur</label>
+                            <select class="option-select">
+                                <option>Noir mat</option>
+                                <option>Gris métallisé</option>
+                                <option>Blanc</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <label>Quantité :</label>
+                        <div class="quantity-control">
+                            <button class="quantity-btn" onclick="updateQuantity(-1)">-</button>
+                            <input type="text" class="quantity-input" value="1" id="quantity">
+                            <button class="quantity-btn" onclick="updateQuantity(1)">+</button>
+                        </div>
+                    </div>
+
+                    <div class="buy-actions">
+                        <button class="add-to-cart-large">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                        <button class="buy-now">
+                            <i class="fas fa-bolt"></i> Acheter maintenant
+                        </button>
+                    </div>
+
+                    <div class="product-features">
+                        <div class="feature">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Livraison offerte dès 500€</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-undo"></i>
+                            <span>Retour gratuit 30 jours</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-lock"></i>
+                            <span>Paiement sécurisé</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Tabs -->
+        <div class="product-tabs">
+            <div class="tabs-header">
+                <button class="tab-btn active" onclick="openTab('description')">
+                    Description
+                </button>
+                <button class="tab-btn" onclick="openTab('specs')">
+                    Caractéristiques techniques
+                </button>
+                <button class="tab-btn" onclick="openTab('reviews')">
+                    Avis clients (217)
+                </button>
+                <button class="tab-btn" onclick="openTab('faq')">
+                    FAQ
+                </button>
+            </div>
+
+            <div class="tab-content">
+                <div id="description" class="tab-pane active">
+                    <h3>Ordinateur portable gaming haute performance</h3>
+                    <p>Découvrez l'ordinateur portable gaming ultime avec des performances exceptionnelles pour les joueurs exigeants et les professionnels du contenu créatif.</p>
+                    
+                    <h4>Caractéristiques principales :</h4>
+                    <ul>
+                        <li>Écran 17.3" QHD 240Hz avec une fluidité exceptionnelle</li>
+                        <li>Processeur Intel Core i9 de 12e génération pour des performances maximales</li>
+                        <li>Carte graphique NVIDIA GeForce RTX 4080 avec 12Go de mémoire GDDR6</li>
+                        <li>Refroidissement avancé avec technologie de dissipation thermique</li>
+                        <li>Clavier rétroéclairé RGB avec touches programmables</li>
+                        <li>Audio haut de gamme avec système Dolby Atmos</li>
+                    </ul>
+                </div>
+
+                <div id="specs" class="tab-pane">
+                    <table>
+                        <tr>
+                            <th>Processeur</th>
+                            <td>Intel Core i9-12900H (24Mo de cache, jusqu'à 5.0 GHz)</td>
+                        </tr>
+                        <tr>
+                            <th>Carte graphique</th>
+                            <td>NVIDIA GeForce RTX 4080 12Go GDDR6</td>
+                        </tr>
+                        <tr>
+                            <th>Écran</th>
+                            <td>17.3" QHD (2560x1440) 240Hz, IPS, 100% sRGB</td>
+                        </tr>
+                        <tr>
+                            <th>Mémoire RAM</th>
+                            <td>32Go DDR5 4800MHz (extensible à 64Go)</td>
+                        </tr>
+                        <tr>
+                            <th>Stockage</th>
+                            <td>SSD 2To NVMe PCIe Gen4</td>
+                        </tr>
+                        <tr>
+                            <th>Système d'exploitation</th>
+                            <td>Windows 11 Professionnel</td>
+                        </tr>
+                        <tr>
+                            <th>Connectivité</th>
+                            <td>Wi-Fi 6E, Bluetooth 5.2, Ethernet 2.5G</td>
+                        </tr>
+                        <tr>
+                            <th>Ports</th>
+                            <td>3x USB 3.2, 1x USB-C Thunderbolt 4, HDMI 2.1, mini-DP</td>
+                        </tr>
+                        <tr>
+                            <th>Batterie</th>
+                            <td>99Wh avec charge rapide</td>
+                        </tr>
+                        <tr>
+                            <th>Poids</th>
+                            <td>2.9 kg</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div id="reviews" class="tab-pane">
+                    <div class="rating-summary">
+                        <div class="average-rating">4.8/5</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Basé sur 217 avis vérifiés</p>
+                    </div>
+                    <!-- Les avis détaillés iraient ici -->
+                </div>
+
+                <div id="faq" class="tab-pane">
+                    <h3>Questions fréquentes</h3>
+                    <div class="faq-item">
+                        <h4>Quelle est la garantie sur ce produit ?</h4>
+                        <p>Ce produit bénéficie d'une garantie constructeur de 2 ans, extensible à 3 ans.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Puis-je ajouter de la RAM ultérieurement ?</h4>
+                        <p>Oui, l'ordinateur dispose de 2 emplacements RAM accessibles pour extension.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="related-products">
+            <h2 class="section-title">Produits similaires</h2>
+            <div class="products-carousel">
+                <!-- Produit similaire 1 -->
+                <div class="product-card">
+                    <img src="images/pc1.jpg" 
+                         alt="PC Gamer Pro" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">PC Gamer Pro</h3>
+                        <p class="product-desc">RTX 4070, i7-13700K, 32Go RAM, 1To SSD</p>
+                        <div class="product-price">
+                            <span class="current-price">2 199,99 €</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit similaire 2 -->
+                <div class="product-card">
+                    <div class="product-badge new">NOUVEAU</div>
+                    <img src="images/1.jpg" 
+                         alt="Sac Transport Gaming" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Sac Transport Gaming 17"</h3>
+                        <p class="product-desc">Compartiment protégé, espace accessoires</p>
+                        <div class="product-price">
+                            <span class="current-price">79,99 €</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit similaire 3 -->
+                <div class="product-card">
+                    <img src="images/1 (1).jpg" 
+                         alt="Souris Gaming Pro" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Souris Gaming Pro</h3>
+                        <p class="product-desc">25K DPI, 11 boutons, poids ajustable</p>
+                        <div class="product-price">
+                            <span class="current-price">129,99 €</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit similaire 4 -->
+                <div class="product-card">
+                    <img src="images/image.jpg" 
+                         alt="Casque Gaming 7.1" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Casque Gaming 7.1</h3>
+                        <p class="product-desc">Audio surround, micro détachable, RGB</p>
+                        <div class="product-price">
+                            <span class="current-price">149,99 €</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>NomDuSite</h3>
+                    <p>Votre boutique en ligne de matériel informatique et électronique.</p>
+                    <p>+225 Support 24/7</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Catégories</h3>
+                    <ul>
+                        <li><a href="#">Ordinateurs Portables</a></li>
+                        <li><a href="#">Ordinateurs de bureau</a></li>
+                        <li><a href="#">Imprimantes & Scanners</a></li>
+                        <li><a href="#">Composants PC</a></li>
+                        <li><a href="#">Périphériques</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Paiement sécurisé</a></li>
+                        <li><a href="#">Retours & Remboursements</a></li>
+                        <li><a href="#">CGV</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Mon compte</h3>
+                    <ul>
+                        <li><a href="#">Connexion</a></li>
+                        <li><a href="#">Mes commandes</a></li>
+                        <li><a href="#">Mes favoris</a></li>
+                        <li><a href="#">Mon profil</a></li>
+                        <li><a href="#">Service client</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 NomDuSite. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fonction pour changer l'image principale
+        function changeImage(src) {
+            document.getElementById('mainImage').src = src;
+            
+            // Mettre à jour les classes actives des vignettes
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            thumbnails.forEach(thumb => thumb.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+
+        // Fonction pour gérer les onglets
+        function openTab(tabName) {
+            // Cacher tous les onglets
+            const tabPanes = document.querySelectorAll('.tab-pane');
+            tabPanes.forEach(pane => pane.classList.remove('active'));
+            
+            // Désactiver tous les boutons d'onglet
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            tabBtns.forEach(btn => btn.classList.remove('active'));
+            
+            // Afficher l'onglet sélectionné
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // Fonction pour mettre à jour la quantité
+        function updateQuantity(change) {
+            const quantityInput = document.getElementById('quantity');
+            let currentValue = parseInt(quantityInput.value);
+            currentValue += change;
+            
+            if (currentValue < 1) currentValue = 1;
+            if (currentValue > 99) currentValue = 99;
+            
+            quantityInput.value = currentValue;
+        }
+
+        // Initialiser la page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialiser les événements des boutons "Ajouter au panier"
+            const addToCartButtons = document.querySelectorAll('.add-to-cart, .add-to-cart-large');
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    alert('Produit ajouté au panier !');
+                    // Ici, vous ajouteriez la logique pour mettre à jour le panier
+                });
+            });
+
+            // Initialiser les événements des vignettes
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

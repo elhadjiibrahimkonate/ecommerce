@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NomDuSite - Catalogue</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>NomDuSite</h1>
+                </div>
+                <div class="support-info">
+                    <div class="support-phone">
+                        <span>+225</span>
+                        Support 24/7
+                    </div>
+                    <a href="#" class="contact-link">Contactez-nous</a>
+                    <div class="cart">
+                        <div class="cart-icon">🛒</div>
+                        <div class="cart-info">
+                            <div class="cart-count">0 article(s)</div>
+                            <div class="cart-price">0,00 €</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <div class="categories-nav">
+                    <div class="category-label">
+                        <strong>NOS CATÉGORIES</strong>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="#" class="active">Ordinateurs Portables</a></li>
+                        <li><a href="#">Ordinateurs de bureau</a></li>
+                        <li><a href="#">Imprimantes & Scanners</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <div class="container">
+        <div class="current-page">
+            <div class="page-title">CATALOGUE DES PRODUITS</div>
+            <div class="page-indicator">42 produits trouvés</div>
+        </div>
+    </div>
+
+    <!-- Search & Filters -->
+    <div class="container">
+        <div class="search-filters">
+            <div class="search-bar">
+                <input type="text" placeholder="Rechercher un produit...">
+                <button><i class="fas fa-search"></i> Rechercher</button>
+            </div>
+            <div class="filters-sort">
+                <button class="filters-btn">
+                    <i class="fas fa-filter"></i> Filtres
+                </button>
+                <div class="sort-select">
+                    <i class="fas fa-sort-amount-down"></i>
+                    Trier par : Pertinence
+                </div>
+            </div>
+        </div>
+
+        <!-- Active Filters -->
+        <div class="active-filters">
+            <!-- Les filtres actifs apparaîtront ici -->
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            <!-- Produit 1 -->
+            <div class="product-card">
+                <div class="product-badge">-15%</div>
+                <img src="images/image.jpg" 
+                     alt="Ordinateur Portable Pro X" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Ordinateur Portable Pro X</h3>
+                    <p class="product-desc">Processeur i7, 16Go RAM, SSD 512Go, écran 15.6" FHD</p>
+                    <div class="product-price">
+                        <span class="current-price">1 299,99 €</span>
+                        <span class="old-price">1 529,99 €</span>
+                    </div>
+                    <div class="availability">
+                        <i class="fas fa-check-circle"></i> En stock
+                    </div>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="reviews">(124 avis)</span>
+                    </div>
+                    <button class="add-to-cart">
+                        <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produit 2 -->
+            <div class="product-card">
+                <div class="product-badge new">NOUVEAU</div>
+                <img src="images/imp1.jpg" 
+                     alt="Imprimante Laser 4-en-1" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Imprimante Laser 4-en-1</h3>
+                    <p class="product-desc">Impression, copie, scan, fax - Connexion WiFi</p>
+                    <div class="product-price">
+                        <span class="current-price">249,99 €</span>
+                    </div>
+                    <div class="availability">
+                        <i class="fas fa-check-circle"></i> En stock
+                    </div>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="reviews">(87 avis)</span>
+                    </div>
+                    <button class="add-to-cart">
+                        <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produit 3 -->
+            <div class="product-card">
+                <img src="images/pc1.jpg" 
+                     alt="PC Bureau Gamer" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">PC Bureau Gamer Ultimate</h3>
+                    <p class="product-desc">RTX 4070, i9-13900K, 32Go RAM, 2To SSD</p>
+                    <div class="product-price">
+                        <span class="current-price">2 799,99 €</span>
+                    </div>
+                    <div class="availability">
+                        <i class="fas fa-clock"></i> Livraison sous 7 jours
+                    </div>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="reviews">(56 avis)</span>
+                    </div>
+                    <button class="add-to-cart">
+                        <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produit 4 -->
+            <div class="product-card">
+                <div class="product-badge">-20%</div>
+                <img src="images/pc2.jpg" 
+                     alt="Écran Gaming 27"" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Écran Gaming 27" 144Hz</h3>
+                    <p class="product-desc">QHD, 1ms, HDR400, AMD FreeSync Premium</p>
+                    <div class="product-price">
+                        <span class="current-price">449,99 €</span>
+                        <span class="old-price">559,99 €</span>
+                    </div>
+                    <div class="availability">
+                        <i class="fas fa-check-circle"></i> En stock
+                    </div>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="reviews">(203 avis)</span>
+                    </div>
+                    <button class="add-to-cart">
+                        <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produit 5 -->
+            <div class="product-card">
+                <img src="images/1.jpg" 
+                     alt="Clavier Mécanique" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Clavier Mécanique RGB</h3>
+                    <p class="product-desc">Switches Cherry MX, rétroéclairage RGB, format TKL</p>
+                    <div class="product-price">
+                        <span class="current-price">129,99 €</span>
+                    </div>
+                    <div class="availability">
+                        <i class="fas fa-check-circle"></i> En stock
+                    </div>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="reviews">(42 avis)</span>
+                    </div>
+                    <button class="add-to-cart">
+                        <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produit 6 -->
+            <div class="product-card">
+                <div class="product-badge">PROMO</div>
+                <img src="images/1 (1).jpg" 
+                     alt="Souris Gaming" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Souris Gaming Wireless</h3>
+                    <p class="product-desc">25K DPI, 8 boutons programmables, charge rapide</p>
+                    <div class="product-price">
+                        <span class="current-price">89,99 €</span>
+                        <span class="old-price">119,99 €</span>
+                    </div>
+                    <div class="availability">
+                        <i class="fas fa-check-circle"></i> En stock
+                    </div>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="reviews">(78 avis)</span>
+                    </div>
+                    <button class="add-to-cart">
+                        <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <a href="#"><i class="fas fa-chevron-left"></i> Précédent</a>
+            <a href="#" class="active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+            <a href="#">Suivant <i class="fas fa-chevron-right"></i></a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>NomDuSite</h3>
+                    <p>Votre boutique en ligne de matériel informatique et électronique.</p>
+                    <p>+225 Support 24/7</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Catégories</h3>
+                    <ul>
+                        <li><a href="#">Ordinateurs Portables</a></li>
+                        <li><a href="#">Ordinateurs de bureau</a></li>
+                        <li><a href="#">Imprimantes & Scanners</a></li>
+                        <li><a href="#">Composants PC</a></li>
+                        <li><a href="#">Périphériques</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Paiement sécurisé</a></li>
+                        <li><a href="#">Retours & Remboursements</a></li>
+                        <li><a href="#">CGV</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Mon compte</h3>
+                    <ul>
+                        <li><a href="#">Connexion</a></li>
+                        <li><a href="#">Mes commandes</a></li>
+                        <li><a href="#">Mes favoris</a></li>
+                        <li><a href="#">Mon profil</a></li>
+                        <li><a href="#">Service client</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 NomDuSite. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
